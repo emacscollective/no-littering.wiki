@@ -8,3 +8,5 @@ Here is (will be) an example `.gitignore`:
 ```
 TODO
 ```
+
+Also see https://github.com/tarsius/no-littering/issues/20.
